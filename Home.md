@@ -5,7 +5,7 @@ The Project "kickercam" is a multi media project written in java. In a whole thi
 
 #Technologies & Software
 Corrently these technologies/software packages are being used:
-Javafx8,
+Javafx,
 [vlcj-javafx](https://github.com/caprica/vlcj-javafx),
 [HLS](https://en.wikipedia.org/wiki/HTTP_Live_Streaming),
 [motion](http://www.lavrsen.dk/foswiki/bin/view/Motion)
