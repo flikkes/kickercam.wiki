@@ -1,1 +1,2 @@
-The central machine is a computer, located in the same local network as the [[Cam Satellite]]s and therefor has access to every satellites [HLS](https://en.wikipedia.org/wiki/HTTP_Live_Streaming).
+#Description
+The central machine is a computer, located in the same (local) network as the [[Cam Satellite]]s and therefore has access to every satellites [HLS](https://en.wikipedia.org/wiki/HTTP_Live_Streaming).
