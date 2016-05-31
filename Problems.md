@@ -1,3 +1,6 @@
 #Saving video to .mjpeg
-##Frames/Speed Problem
-Currently every .mjpeg-file that is saved will be played by vlc-player in a way too high speed.
+##Frames/Speed problem
+Currently every .mjpeg-file has been saved will be played by vlc-player in a way too high speed.
+
+#Split View problem
+split view only showing one of four videos
