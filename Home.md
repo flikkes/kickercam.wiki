@@ -9,3 +9,4 @@ Corrently these technologies/software packages are being used:
 * [vlcj-javafx](https://github.com/caprica/vlcj-javafx),
 * [HLS](https://en.wikipedia.org/wiki/HTTP_Live_Streaming),
 * [motion](http://www.lavrsen.dk/foswiki/bin/view/Motion)
+All major [problems]([[Problems]]) that occur during development will be part of the paper for this project.
