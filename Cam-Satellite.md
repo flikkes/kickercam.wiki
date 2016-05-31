@@ -1,1 +1,2 @@
+#Description
 A cam satellite specifies a camera capable of being used as a pc-cam connected to a computer. The computer grabs the live video and makes it available to be reached over a local network via HTTP.
