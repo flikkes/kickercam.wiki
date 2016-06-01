@@ -5,9 +5,10 @@ The Project "kickercam" is a multi media project written in java. In a whole thi
 
 #Technologies & Software
 Corrently these technologies/software packages are being used:
-* Javafx,
-* [vlcj-javafx](https://github.com/caprica/vlcj-javafx),
-* [HLS](https://en.wikipedia.org/wiki/HTTP_Live_Streaming),
+* JavaFX
+* [vlcj-javafx](https://github.com/caprica/vlcj-javafx)
+* [HLS](https://en.wikipedia.org/wiki/HTTP_Live_Streaming)
 * [motion](http://www.lavrsen.dk/foswiki/bin/view/Motion)
+* [commons-io](https://commons.apache.org/proper/commons-io/)
 
 All major [problems](https://github.com/flikkes/kickercam/wiki/Problems) that occur during development will be part of the paper for this project.
