@@ -3,5 +3,3 @@
 
 #Split View problem
 * split view only showing one of four videos (solved)
-
-
