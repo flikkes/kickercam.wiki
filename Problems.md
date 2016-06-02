@@ -3,3 +3,4 @@
 
 #Split View problem
 * split view only showing one of four videos (solved)
+* rendering and displaying four HD-Videos will presumably be too much for javafx surface -> split view might need to have a slightly lower resolution.
